@@ -14,7 +14,7 @@ export const artists: Artist[] = [
     worksCount: 24,
     verified: true,
     accentColor: "#D4AF37",
-    bg: "from-yellow-950 to-obsidian-900",
+    bg: "from-amber-100 to-yellow-200",
     joined: "2021",
   },
   {
@@ -30,7 +30,7 @@ export const artists: Artist[] = [
     worksCount: 18,
     verified: true,
     accentColor: "#6BB5D4",
-    bg: "from-blue-950 to-obsidian-900",
+    bg: "from-sky-100 to-blue-200",
     joined: "2022",
   },
   {
@@ -46,7 +46,7 @@ export const artists: Artist[] = [
     worksCount: 31,
     verified: true,
     accentColor: "#EFC84A",
-    bg: "from-amber-950 to-obsidian-900",
+    bg: "from-orange-100 to-amber-200",
     joined: "2020",
   },
   {
@@ -62,7 +62,7 @@ export const artists: Artist[] = [
     worksCount: 15,
     verified: true,
     accentColor: "#C9A026",
-    bg: "from-orange-950 to-obsidian-900",
+    bg: "from-orange-100 to-rose-200",
     joined: "2022",
   },
   {
@@ -78,7 +78,7 @@ export const artists: Artist[] = [
     worksCount: 22,
     verified: true,
     accentColor: "#D45A37",
-    bg: "from-red-950 to-obsidian-900",
+    bg: "from-rose-100 to-red-200",
     joined: "2021",
   },
   {
@@ -94,7 +94,7 @@ export const artists: Artist[] = [
     worksCount: 11,
     verified: false,
     accentColor: "#8B6FD4",
-    bg: "from-purple-950 to-obsidian-900",
+    bg: "from-violet-100 to-purple-200",
     joined: "2023",
   },
 ];

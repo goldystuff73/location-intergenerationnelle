@@ -55,7 +55,7 @@ export default function ArtistesPage() {
                 <div className="w-28 h-28">
                   <AvatarSvg color={artist.accentColor} />
                 </div>
-                <div className="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="absolute inset-0 bg-white/25 opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
 
               {/* Info */}

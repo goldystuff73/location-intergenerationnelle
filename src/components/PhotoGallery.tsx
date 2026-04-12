@@ -36,9 +36,10 @@ export default function PhotoGallery({ artwork }: Props) {
       aria-label="Galerie d'images" role="region">
 
       {/* Main display */}
-      <div className={`relative h-96 lg:h-[520px] overflow-hidden border border-gold-400/15
-                       bg-gradient-to-br from-${artwork.bgFrom} to-${artwork.bgTo}
-                       focus-within:border-gold-400/30 transition-colors duration-300`}>
+      <div className="relative h-96 lg:h-[520px] overflow-hidden border border-gold-400/15
+                       bg-gradient-to-br from-amber-50 via-orange-50 to-sky-100
+                       focus-within:border-gold-400/30 transition-colors duration-300">
+        <div className="absolute inset-0 opacity-40 zellige-bg" />
         <ArtworkSvg
           accent={artwork.accentColor}
           type={artwork.type}
@@ -62,13 +63,13 @@ export default function PhotoGallery({ artwork }: Props) {
 
         {/* Type indicator */}
         <div className="absolute bottom-4 right-4 font-body text-[10px] tracking-widest uppercase
-                         text-gold-400/60 border border-gold-400/20 px-3 py-1 bg-obsidian-900/60 z-10">
+                         text-gold-700 border border-gold-400/30 px-3 py-1 bg-white/75 z-10">
           {artwork.type === "tableau" ? "Tableau" : "Sculpture"}
         </div>
 
         {/* View label */}
         <div className="absolute bottom-4 left-4 font-body text-[10px] tracking-widest uppercase
-                         text-cream/40 border border-gold-400/10 px-3 py-1 bg-obsidian-900/60 z-10">
+                         text-cream/75 border border-gold-400/25 px-3 py-1 bg-white/75 z-10">
           {VIEW_LABELS[activeView][locale]}
         </div>
 
@@ -80,8 +81,8 @@ export default function PhotoGallery({ artwork }: Props) {
           }}
           className="absolute left-3 top-1/2 -translate-y-1/2 z-10
                      w-8 h-8 flex items-center justify-center
-                     bg-obsidian-900/60 border border-gold-400/15
-                     text-cream/50 hover:text-gold-400 hover:border-gold-400/40
+                     bg-white/75 border border-gold-400/25
+                     text-cream/70 hover:text-gold-500 hover:border-gold-400/45
                      transition-all duration-200"
           aria-label="Vue précédente"
         >
@@ -94,8 +95,8 @@ export default function PhotoGallery({ artwork }: Props) {
           }}
           className="absolute right-3 top-1/2 -translate-y-1/2 z-10
                      w-8 h-8 flex items-center justify-center
-                     bg-obsidian-900/60 border border-gold-400/15
-                     text-cream/50 hover:text-gold-400 hover:border-gold-400/40
+                     bg-white/75 border border-gold-400/25
+                     text-cream/70 hover:text-gold-500 hover:border-gold-400/45
                      transition-all duration-200"
           aria-label="Vue suivante"
         >
@@ -110,13 +111,14 @@ export default function PhotoGallery({ artwork }: Props) {
             key={view}
             onClick={() => setActiveView(view)}
             className={`relative h-20 overflow-hidden border transition-all duration-200
-                        bg-gradient-to-br from-${artwork.bgFrom} to-${artwork.bgTo}
+                        bg-gradient-to-br from-amber-50 via-orange-50 to-sky-100
                         ${activeView === view
                           ? "border-gold-400/60 ring-1 ring-gold-400/30"
                           : "border-gold-400/10 hover:border-gold-400/30 opacity-60 hover:opacity-90"}`}
             aria-label={VIEW_LABELS[view][locale]}
             aria-pressed={activeView === view}
           >
+            <span className="absolute inset-0 opacity-35 zellige-bg" />
             <ArtworkSvg
               accent={artwork.accentColor}
               type={artwork.type}

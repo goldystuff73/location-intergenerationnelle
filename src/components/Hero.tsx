@@ -84,7 +84,7 @@ const artCards = [
     x: "right-[4%]", y: "top-[18%]",
     rotate: "rotate-[4deg]",
     delay:  "delay-300",
-    color:  "from-[#2A1F0A] to-[#1A1200]",
+    color:  "from-amber-100 to-orange-200",
     accent: "#EFC84A",
   },
   {
@@ -95,7 +95,7 @@ const artCards = [
     x: "right-[10%]", y: "bottom-[20%]",
     rotate: "-rotate-[3deg]",
     delay:  "delay-500",
-    color:  "from-[#0A1A2A] to-[#001220]",
+    color:  "from-sky-100 to-cyan-200",
     accent: "#6BB5D4",
   },
   {
@@ -106,7 +106,7 @@ const artCards = [
     x: "right-[28%]", y: "top-[10%]",
     rotate: "rotate-[1deg]",
     delay:  "delay-400",
-    color:  "from-[#1A0A0A] to-[#120000]",
+    color:  "from-rose-100 to-pink-200",
     accent: "#D45A37",
   },
 ];
@@ -337,7 +337,7 @@ function ArtCard({ card, visible }: ArtCardProps) {
       className={`
         absolute ${card.x} ${card.y} ${card.rotate}
         w-40 rounded-sm overflow-hidden
-        border border-gold-400/20 shadow-[0_8px_32px_rgba(0,0,0,0.6)]
+        border border-gold-400/20 shadow-[0_8px_28px_rgba(212,175,55,0.15)]
         cursor-pointer group
         transition-all duration-1000
         hover:scale-105 hover:shadow-[0_12px_48px_rgba(212,175,55,0.2)]

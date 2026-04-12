@@ -49,7 +49,7 @@ export default function Navbar() {
           fixed top-0 inset-x-0 z-50
           transition-all duration-500
           ${scrolled
-            ? "glass-dark border-b border-gold-400/15 py-3 shadow-[0_4px_40px_rgba(0,0,0,0.6)]"
+            ? "glass-dark border-b border-gold-400/20 py-3 shadow-[0_10px_28px_rgba(212,175,55,0.12)]"
             : "bg-transparent py-5"}
         `}
       >
@@ -72,7 +72,7 @@ export default function Navbar() {
                     after:transition-transform after:duration-300
                     ${isActive(link.href)
                       ? "text-gold-400 after:scale-x-100"
-                      : "text-cream/55 hover:text-gold-400 after:scale-x-0 hover:after:scale-x-100 after:origin-center"}
+                      : "text-cream/75 hover:text-gold-500 after:scale-x-0 hover:after:scale-x-100 after:origin-center"}
                   `}
                 >
                   {link.label}
@@ -89,7 +89,7 @@ export default function Navbar() {
             <button
               onClick={openCart}
               aria-label={t.nav.cart}
-              className="relative text-cream/50 hover:text-gold-400 transition-colors duration-200"
+              className="relative text-cream/70 hover:text-gold-500 transition-colors duration-200"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 22 22" stroke="currentColor" strokeWidth="1.4">
                 <path strokeLinecap="round" strokeLinejoin="round"
@@ -113,7 +113,7 @@ export default function Navbar() {
 
           {/* Mobile: cart + hamburger */}
           <div className="lg:hidden flex items-center gap-3">
-            <button onClick={openCart} className="relative text-cream/50">
+            <button onClick={openCart} className="relative text-cream/70 hover:text-gold-500 transition-colors">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 22 22" stroke="currentColor" strokeWidth="1.4">
                 <path strokeLinecap="round" strokeLinejoin="round"
                   d="M4 4h2l2.4 8.6A2 2 0 008.33 15H16a2 2 0 001.96-1.6L19.5 7H6" />
@@ -159,7 +159,7 @@ export default function Navbar() {
               key={link.href}
               href={link.href}
               className={`font-display text-2xl font-light tracking-wider transition-colors duration-200
-                ${isActive(link.href) ? "text-gold-400" : "text-cream/70 hover:text-gold-400"}`}
+                ${isActive(link.href) ? "text-gold-500" : "text-cream/80 hover:text-gold-500"}`}
             >
               {link.label}
             </Link>
@@ -173,7 +173,7 @@ export default function Navbar() {
       </div>
 
       {menuOpen && (
-        <div className="lg:hidden fixed inset-0 z-30 bg-black/50" onClick={() => setMenuOpen(false)} />
+        <div className="lg:hidden fixed inset-0 z-30 bg-[#2A241C]/20" onClick={() => setMenuOpen(false)} />
       )}
     </>
   );

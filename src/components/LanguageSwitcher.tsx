@@ -55,7 +55,7 @@ export default function LanguageSwitcher() {
           role="listbox"
           className="absolute top-full mt-1 right-0 w-36 py-1
                      bg-obsidian-800 border border-gold-400/20
-                     shadow-[0_8px_32px_rgba(0,0,0,0.6)] z-50"
+                     shadow-[0_10px_30px_rgba(212,175,55,0.16)] z-50"
         >
           {LOCALES.map((l) => (
             <button

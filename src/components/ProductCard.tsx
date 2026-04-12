@@ -42,12 +42,13 @@ export default function ProductCard({ artwork }: Props) {
                          hover:shadow-[0_8px_40px_rgba(212,175,55,0.12)]">
       {/* ── Art canvas ── */}
       <Link href={href} className="relative block h-56 overflow-hidden bg-obsidian-900">
-        <div className={`absolute inset-0 bg-gradient-to-br from-${artwork.bgFrom} to-${artwork.bgTo}`} />
+        <div className="absolute inset-0 bg-gradient-to-br from-amber-50 via-orange-50 to-sky-100" />
+        <div className="absolute inset-0 opacity-40 zellige-bg" />
         <ArtworkSvg accent={artwork.accentColor} type={artwork.type} />
 
         {/* Hover overlay */}
-        <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-          <span className="font-body text-xs tracking-[0.25em] uppercase text-gold-300 border border-gold-400/50 px-4 py-2 bg-black/20">
+        <div className="absolute inset-0 bg-white/35 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+          <span className="font-body text-xs tracking-[0.25em] uppercase text-gold-700 border border-gold-500/40 px-4 py-2 bg-white/70">
             {locale === "fr" ? "Voir l'œuvre" : locale === "ar" ? "مشاهدة العمل" : "View artwork"}
           </span>
         </div>
@@ -73,7 +74,7 @@ export default function ProductCard({ artwork }: Props) {
 
         {/* Type badge */}
         <span className="absolute top-3 right-3 font-body text-[9px] tracking-widest uppercase
-                         text-cream/30 bg-black/40 px-2 py-0.5">
+                         text-cream/75 bg-white/70 px-2 py-0.5 border border-gold-400/20">
           {artwork.type === "tableau" ? tp.tableaux : tp.sculptures}
         </span>
       </Link>

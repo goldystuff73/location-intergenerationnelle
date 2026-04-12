@@ -10,12 +10,12 @@
   --gold-primary:   #D4AF37;
   --gold-light:     #EFC84A;
   --gold-dark:      #A8801B;
-  --bg-primary:     #0A0A0A;
-  --bg-surface:     #111111;
-  --bg-elevated:    #1A1A1A;
-  --text-primary:   #F5EDD6;
-  --text-secondary: #B8A88A;
-  --text-muted:     #6B6B6B;
+  --bg-primary:     #FFFFFF;
+  --bg-surface:     #FAF8F3;
+  --bg-elevated:    #F3EEE4;
+  --text-primary:   #2A241C;
+  --text-secondary: #7B6C56;
+  --text-muted:     #A08F76;
   --border-gold:    rgba(212, 175, 55, 0.25);
 }
 
@@ -85,9 +85,10 @@ body {
   }
 
   .glass-dark {
-    background: rgba(17, 17, 17, 0.8);
+    background: rgba(255, 255, 255, 0.88);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 175, 55, 0.18);
   }
 
   .zellige-bg {
@@ -96,15 +97,15 @@ body {
         45deg,
         transparent,
         transparent 20px,
-        rgba(212, 175, 55, 0.03) 20px,
-        rgba(212, 175, 55, 0.03) 21px
+        rgba(212, 175, 55, 0.08) 20px,
+        rgba(212, 175, 55, 0.08) 21px
       ),
       repeating-linear-gradient(
         -45deg,
         transparent,
         transparent 20px,
-        rgba(212, 175, 55, 0.03) 20px,
-        rgba(212, 175, 55, 0.03) 21px
+        rgba(212, 175, 55, 0.08) 20px,
+        rgba(212, 175, 55, 0.08) 21px
       );
   }
 }

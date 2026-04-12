@@ -20,7 +20,7 @@ export default function CartSidebar() {
     <>
       {/* Backdrop */}
       <div
-        className={`fixed inset-0 z-50 bg-black/60 transition-opacity duration-300
+        className={`fixed inset-0 z-50 bg-[#2A241C]/25 transition-opacity duration-300
                     ${isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
         onClick={closeCart}
       />
@@ -31,7 +31,7 @@ export default function CartSidebar() {
         className={`
           fixed top-0 bottom-0 z-50 w-full max-w-md
           bg-obsidian-800 border-l border-gold-400/15
-          flex flex-col shadow-[-8px_0_40px_rgba(0,0,0,0.7)]
+          flex flex-col shadow-[-8px_0_34px_rgba(212,175,55,0.15)]
           transition-transform duration-400 ease-in-out
           ${dir === "rtl" ? "left-0 border-r border-l-0" : "right-0"}
           ${isOpen ? "translate-x-0" : dir === "rtl" ? "-translate-x-full" : "translate-x-full"}
@@ -80,7 +80,8 @@ export default function CartSidebar() {
                 className="flex gap-4 p-3 border border-gold-400/10 bg-obsidian-900/50 hover:border-gold-400/25 transition-colors">
                 {/* Thumb */}
                 <div className="w-16 h-16 flex-shrink-0 relative overflow-hidden">
-                  <div className={`absolute inset-0 bg-gradient-to-br from-${artwork.bgFrom} to-${artwork.bgTo}`} />
+                  <div className="absolute inset-0 bg-gradient-to-br from-amber-50 via-orange-50 to-sky-100" />
+                  <div className="absolute inset-0 opacity-35 zellige-bg" />
                   <ArtworkSvg accent={artwork.accentColor} type={artwork.type} size="sm" />
                 </div>
                 {/* Info */}

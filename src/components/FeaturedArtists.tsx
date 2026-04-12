@@ -50,7 +50,7 @@ export default function FeaturedArtists() {
                 <div className="w-20 h-20">
                   <AvatarSvg color={artist.accentColor} />
                 </div>
-                <div className="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="absolute inset-0 bg-white/25 opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
               <div className="p-5 flex flex-col gap-2">
                 <div className="flex items-center gap-2">
