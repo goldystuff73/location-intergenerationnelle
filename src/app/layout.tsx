@@ -3,7 +3,6 @@ import { Cormorant_Garamond, Inter, Amiri } from "next/font/google";
 import "./globals.css";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { CartProvider }     from "@/contexts/CartContext";
-import WhatsAppButton       from "@/components/WhatsAppButton";
 
 const cormorant = Cormorant_Garamond({
   subsets:  ["latin"],
@@ -29,16 +28,16 @@ const amiri = Amiri({
 });
 
 export const metadata: Metadata = {
-  title:       "Lawha Maroc — Marketplace d'Art Marocain",
-  description: "Découvrez et achetez des œuvres d'art marocaines authentiques. Peintures, calligraphie, zellige et artisanat des meilleurs artistes du Maroc.",
-  keywords:    ["art marocain", "marketplace", "peinture", "calligraphie", "zellige", "artisanat", "Maroc"],
+  title:       "Conecta Generaciones — Alquiler intergeneracional en España",
+  description: "Plataforma para conectar estudiantes internacionales con personas mayores que viven solas. Alojamiento a precio simbólico a cambio de compañía y apoyo cotidiano.",
+  keywords:    ["alquiler intergeneracional", "estudiantes internacionales", "personas mayores", "convivencia solidaria", "España"],
   icons: {
     icon: "/favicon.svg",
   },
   openGraph: {
-    title:       "Lawha Maroc",
-    description: "Marketplace d'art marocain authentique",
-    locale:      "fr_MA",
+    title:       "Conecta Generaciones",
+    description: "Convivencia solidaria entre estudiantes internacionales y personas mayores en España.",
+    locale:      "es_ES",
     type:        "website",
   },
 };
@@ -49,7 +48,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="fr" suppressHydrationWarning>
+    <html lang="es" suppressHydrationWarning>
       <body
         className={`${cormorant.variable} ${inter.variable} ${amiri.variable} bg-obsidian-900 text-cream antialiased`}
         suppressHydrationWarning
@@ -57,7 +56,6 @@ export default function RootLayout({
         <LanguageProvider>
           <CartProvider>
             {children}
-            <WhatsAppButton />
           </CartProvider>
         </LanguageProvider>
       </body>
